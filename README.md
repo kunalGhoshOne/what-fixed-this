@@ -1,5 +1,6 @@
 # what-fixed-this
-All things that fixed here
+All things that fixed here 
+(you also can edit this as u like, let's tell and help ourselves without any restrictions and reputation points.) 
 
 
 #### 1. I can't use virtual box in ubuntu 22.04 lts and it shows this error "" 
